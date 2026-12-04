@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Good Host Music provides DJ services for weddings and corporate events. Tell us what you’re planning.">
+<title>Good Host Music | Wedding & Event DJ</title>
+<link rel="stylesheet" href="style.css">
+<script src="web3forms-inquiry.js" defer></script>
+</head>
+<body id="top">
+<header class="shell">
+  <a class="brand" href="#top"><span class="record" aria-hidden="true"></span> Good Host Music</a>
+  <nav aria-label="Main navigation"><a href="#events">Services</a><a class="venue-link" href="#venues">For venues</a><a class="nav-contact" href="#contact">Get in touch</a></nav>
+</header>
+<main class="shell">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="intro">
+      <p class="eyebrow">Wedding &amp; Event DJ</p>
+      <h1 id="hero-title">Good music.<br><em>Great company.</em></h1>
+      <p>From first dances to company parties, Good Host Music plays to the room and keeps the celebration moving.</p>
+      <a class="button" href="#contact">Tell us about your event</a>
+    </div>
+    <img fetchpriority="high" src="https://images.pexels.com/photos/13434438/pexels-photo-13434438.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1440" alt="Newlyweds and guests dancing together at a wedding reception">
+  </section>
+  <section id="events" class="events" aria-labelledby="events-title">
+    <h2 id="events-title">DJ services</h2>
+    <div class="event-grid">
+      <article><h3>Weddings</h3><p>Music for the moments you’ve planned and the ones that happen on the dance floor. Share your must-play songs and the feel you’re after.</p></article>
+      <article><h3>Corporate events</h3><p>DJ sets for holiday parties, team celebrations, and company gatherings, with music that fits the crowd and the occasion.</p></article>
+    </div>
+    <aside class="venue" id="venues" aria-labelledby="venue-title">
+      <div><h3 id="venue-title">For venues &amp; planners</h3><p>Let’s connect about your space, event timelines, and vendor referrals.</p></div>
+      <a href="#contact">Get in touch</a>
+    </aside>
+  </section>
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div>
+      <h2 id="contact-title">Let’s talk music.</h2>
+      <p>Have a date in mind or want to connect about your venue? Tell us a little about what you’re planning.</p>
+      <a href="mailto:ryan@goodhostmusic.com">ryan@goodhostmusic.com</a>
+    </div>
+    <form id="inquiry" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="d0117b3e-8a80-467e-bfb1-578c6f0ed496">
+      <input type="hidden" name="redirect" value="https://web3forms.com/success">
+      <input type="hidden" name="subject" value="New Good Host Music inquiry">
+      <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
+      <div class="fields">
+        <label>Name<input name="name" autocomplete="name" maxlength="120" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label>What are you planning?<select name="Event type" required><option value="">Choose an option</option><option>Wedding</option><option>Corporate event</option><option>Venue partnership</option><option>Other event</option></select></label>
+        <label><span class="field-label">Event date <span class="optional">(optional)</span></span><input type="date" name="Date"></label>
+      </div>
+      <label>Tell us a little more<textarea name="message" rows="4" maxlength="1000" placeholder="Venue, city, music ideas, or anything you’d like us to know" required></textarea></label>
+      <button class="button" type="submit">Send inquiry</button>
+      <p class="form-note" id="inquiry-status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer class="shell"><span>Good Host Music</span><a href="https://www.pexels.com/photo/bride-groom-and-wedding-guests-dancing-at-the-wedding-reception-13434438/">Photo by Jonathan Nenemann</a></footer>
+</body>
+</html>
